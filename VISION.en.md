@@ -28,12 +28,12 @@ The same records and actions should be accessible without chat.
 
 ## Where we start
 
-That’s the vision. Our first end-to-end workflow in **erp4us** is deliberately narrower.
+That’s the vision. The first end-to-end workflow in **Not Another Business System** is deliberately narrower.
 A small machine builder buys every part and has at most one small warehouse.
 We follow an order from quotation through purchasing and goods receipt to shipment.
-The [roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md) tracks progress on each step.
+The [roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md) tracks progress on each step.
 
 **Where do you still keep a second spreadsheet?** Tell us in
-[Discussions](https://github.com/erp4us-org/erp4us/discussions) who needs it, what it contains
+[Discussions](https://github.com/orgs/notbs-org/discussions) who needs it, what it contains
 and which decision depends on it. A fictional example is enough. Leave out real customer,
 personal and company data. No coding required.

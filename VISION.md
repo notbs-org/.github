@@ -28,12 +28,12 @@ ob sie rausgeht. Dieselben Belege und Aktionen sind auch ohne Chat erreichbar.
 
 ## Wo wir anfangen
 
-Das ist unser Zielbild. Unser erster durchgängiger Ablauf in **erp4us** ist bewusst enger.
+Das ist unser Zielbild. Der erste durchgängige Ablauf in **Not Another Business System** ist bewusst enger.
 Ein kleiner Maschinenbauer kauft alle Teile zu und hat höchstens ein kleines Lager.
 Wir verfolgen einen Auftrag vom Angebot über Einkauf und Wareneingang bis zum Versand.
-Den Stand der einzelnen Schritte zeigt die [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md).
+Den Stand der einzelnen Schritte zeigt die [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md).
 
 **Wo führt ihr heute noch eine zweite Liste?** Beschreibt uns in den
-[Diskussionen](https://github.com/erp4us-org/erp4us/discussions), wer sie braucht,
+[Diskussionen](https://github.com/orgs/notbs-org/discussions), wer sie braucht,
 was darin steht und welche Entscheidung davon abhängt. Ein erfundenes Beispiel reicht.
 Bitte lasst echte Kunden-, Personen- und Betriebsdaten weg. Ihr braucht dafür keinen Code.

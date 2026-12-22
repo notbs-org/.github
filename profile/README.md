@@ -27,35 +27,57 @@ selben Auftrag sehen, was fehlt, wer etwas zugesagt hat und was jetzt zu tun ist
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Einen Artikel finden
 
 Suche in der [Live-Demo](https://demo.notbs.org/) nach `motor`, öffne einen Artikel
-und prüfe den Bestand. Du kannst auch dem Assistenten eine Anschlussfrage stellen.
-Vorgeschlagene Änderungen prüfst und bestätigst du selbst.
+und prüfe Bestand, Preise und Lieferant. Dieselbe Suche findet Kunden, Aufträge und alles
+mit einem Tag wie `#Schnelldreher`.
 
-![Suche mit einer Motorhalterung und zwei Motoren](https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.jpg)
+![Suche nach „motor“ mit vier passenden Artikeln](https://raw.githubusercontent.com/notbs-org/.github/main/profile/de/search.webp)
 
 <details>
-<summary>Tagesübersicht und Artikelliste ansehen</summary>
+<summary>Startseite ansehen</summary>
 
-![Tagesübersicht mit überfälligen Aufträgen und Lieferbestätigungen](https://raw.githubusercontent.com/notbs-org/.github/main/profile/start.jpg)
+Die Startseite zeigt, was heute hängt oder fällig ist, und bietet den nächsten Schritt an.
 
-![Artikelliste mit verfügbaren Mengen, Zuläufen und Einkaufspreisen](https://raw.githubusercontent.com/notbs-org/.github/main/profile/products.jpg)
+![Startseite mit blockierten Aufträgen, überfälligen Bestellungen und einer fälligen Rechnung](https://raw.githubusercontent.com/notbs-org/.github/main/profile/de/today.webp)
 
 </details>
 
-**In Entwicklung.** Die Bilder zeigen die [englische Oberfläche](https://github.com/notbs-org/ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) mit erfundenen Daten von NovaMotion. Bitte verwende beim Ausprobieren ebenfalls Testdaten.
+**In Entwicklung.** Die Bilder zeigen die aktuelle [Oberfläche](https://github.com/notbs-org/ui) mit erfundenen Firmen und Zahlen. Bitte verwende beim Ausprobieren ebenfalls Testdaten.
+
+### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/calculate.svg" width="22" height="22" alt=""> Kalkulieren und Angebote schreiben
+
+Rechne den Preis aus Material, Stunden und Aufschlag, auch bevor der Kunde feststeht. Das bleibt
+intern: Der Kunde sieht nur Pakete, Texte und Preise. Will er etwas anderes, schreibst du eine
+neue Version unter derselben Nummer; die alte bleibt lesbar.
+
+![Kalkulation mit zwei Paketen, dem Weg vom Einkauf zum Preis und der Marge](https://raw.githubusercontent.com/notbs-org/.github/main/profile/de/calculation.webp)
 
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Aufträge auf dem Kanban-Board verfolgen
 
-Jede Karte zeigt, wo ein Auftrag steht. Fehlteile, Lieferverzug und überschrittene
-Termine sind direkt am Auftrag markiert.
+Jede Karte zeigt, wo ein Auftrag steht. Fehlende Teile, Lieferverzug und überfällige
+Bestellungen sind direkt am Auftrag markiert. Karten schiebst du nicht: Die Phase ergibt
+sich aus dem, was erledigt ist.
 
-![Zwölf Aufträge in fünf Phasen mit Hinweisen auf Fehlteile und Terminrisiken](https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.jpg)
+![15 Aufträge nach Phase mit Hinweisen auf fehlende Teile, Lieferverzug und eine überfällige Bestellung](https://raw.githubusercontent.com/notbs-org/.github/main/profile/de/board.webp)
 
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/history.svg" width="22" height="22" alt=""> In der Auftragsakte nachsehen
 
-Öffne eine Karte. Die Chronik zeigt, wann der Lieferant den Termin geändert hat.
-Angebot, Bestellungen, E-Mail und Anhang bleiben im Zusammenhang sichtbar.
+Öffne eine Karte. Die Chronik zeigt, wer wann was gemacht hat und welchen Termin der
+Lieferant bestätigt hat. Angebot, Bestellungen und Belege bleiben im Zusammenhang, und
+daneben steht der nächste Schritt.
 
-![Auftragsakte mit einer Bestellung, die zwei Tage nach dem Liefertermin eintrifft](https://raw.githubusercontent.com/notbs-org/.github/main/profile/order-file.jpg)
+![Auftragsakte mit einer überfälligen Bestellung, die den Liefertermin gefährdet, und dem nächsten Schritt](https://raw.githubusercontent.com/notbs-org/.github/main/profile/de/order-file.webp)
+
+### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/assistant.svg" width="22" height="22" alt=""> Vorbereiten lassen, selbst entscheiden
+
+Zieh die Anfrage eines Kunden als PDF in den Assistenten: Stehen Artikelnummern und Mengen
+darin, bereitet er das Angebot vor. Angelegt wird es erst, wenn du bestätigst. Das geht auch
+ohne KI-Modell; für freie Fragen bindest du ein eigenes an.
+
+Du nutzt schon ein KI-Programm auf deinem Computer? Es kann über MCP mit deinen Rechten lesen,
+ändern kann es nichts. Was es liest, geht an das Modell, das du dort eingestellt hast. Deshalb
+ist die Anbindung aus, bis ein Administrator sie für die Firma einschaltet.
+
+Alles in Bewegung: [sieben kurze Videos](https://notbs.org/demos/#videos).
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Bau mit uns
 

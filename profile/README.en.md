@@ -25,46 +25,64 @@ same order and see what’s missing, who promised what and what to do next.
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Try the workspace
 
-Search for `motor` in the [live demo](https://demo.notbs.org/) to find parts by name
-or number. Open an article to check stock or ask the AI assistant a follow-up question.
-You review proposed changes before confirming them.
+Search for `motor` in the [live demo](https://demo.notbs.org/), open an article and check
+stock, prices and supplier. The same search finds customers, orders and everything with a
+tag such as `#Fast mover`.
 
-![Workspace search showing a motor mounting plate and two motors](https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.jpg)
+![Search for “motor” with four matching articles](https://raw.githubusercontent.com/notbs-org/.github/main/profile/en/search.webp)
 
 <details>
-<summary>See today's work and the article list</summary>
+<summary>See the start page</summary>
 
-![Daily overview with overdue orders and supplier confirmations](https://raw.githubusercontent.com/notbs-org/.github/main/profile/start.jpg)
+The start page shows what is stuck or due today and offers the next step.
 
-![Article list showing available quantities, incoming stock and purchase prices](https://raw.githubusercontent.com/notbs-org/.github/main/profile/products.jpg)
+![Start page with blocked orders, overdue purchase orders and an invoice due](https://raw.githubusercontent.com/notbs-org/.github/main/profile/en/today.webp)
 
 </details>
 
-**Early development.** These screenshots show the [Angular workspace](https://github.com/notbs-org/ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) running with synthetic NovaMotion data.
-Use fictional data for evaluation. Our first goal is to take a small machine builder from quotation
-through purchasing and goods receipt to shipment.
+**Early development.** The screenshots show the current [Workspace](https://github.com/notbs-org/ui)
+with made-up companies and figures. Use fictional data for evaluation. Our first goal is to take a
+small machine builder from quotation through purchasing and goods receipt to shipment.
+
+## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/calculate.svg" width="22" height="22" alt=""> Calculate and quote
+
+Work out the price from material, hours and markup, even before the customer is known. This stays
+internal: the customer only sees packages, texts and prices. For a change you write a new version
+under the same number; the old one stays readable.
+
+![Calculation with two packages, the way from cost to price and the margin](https://raw.githubusercontent.com/notbs-org/.github/main/profile/en/calculation.webp)
 
 ## Track orders across departments
 
-Available now in the workspace, with synthetic data.
-
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Order board
 
-Every open order by stage, from order received through procurement, production and inspection
-to shipment. Cards flag missing parts, supply delays and overdue dates, so assembly sees which
-orders are waiting and sales sees which promises are at risk.
+Every open order by stage, from procurement through delivery and invoicing to payment. Cards
+flag missing parts, supply delays and overdue purchase orders. You don’t move cards: the stage
+follows from what has been done.
 
-![Order board with twelve orders in five stages; cards flagged Parts missing, Supply delay and Overdue](https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.jpg)
+![Order board with 15 orders by stage; cards flagged Parts missing, Purchase overdue and Supply delay](https://raw.githubusercontent.com/notbs-org/.github/main/profile/en/board.webp)
 
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/history.svg" width="22" height="22" alt=""> Order file with a timeline
 
-Open a card to see the linked quotation and purchase orders, a timeline with the supplier's
-revised delivery date, the mail that changed it and its attachment, and what to do next.
-The next person can see what changed and why.
+Open a card to see the linked quotation and purchase orders, a timeline with the date the
+supplier confirmed and the documents, and what to do next. The next person can see what
+changed and why.
 
-![Blocked order file: a purchase order arrives two days after the delivery date, with the timeline and the next step](https://raw.githubusercontent.com/notbs-org/.github/main/profile/order-file.jpg)
+![Order file at risk: an overdue purchase order, with the timeline and the next step](https://raw.githubusercontent.com/notbs-org/.github/main/profile/en/order-file.webp)
 
 [Tell us what you would need on the card](https://github.com/orgs/notbs-org/discussions).
+
+## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/assistant.svg" width="22" height="22" alt=""> Let it prepare, decide yourself
+
+Drop a customer’s inquiry as a PDF on the assistant: if it contains article numbers and
+quantities, the assistant prepares the quotation. It is only created when you confirm. This works
+without an AI model, too; for free questions you connect your own.
+
+Already using an AI program on your computer? It can read over MCP with your rights, and it cannot
+change anything. What it reads goes to the model set up there. That is why the connection is off
+until an administrator switches it on for the company.
+
+See it in motion: [seven short videos](https://notbs.org/en/demos/#videos).
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Build with us
 
